@@ -1,0 +1,6 @@
+title: LibreMinded Linux Reference
+description: Linux-Befehle auf Deutsch und Englisch · Debian 13
+url: https://libreminded.github.io
+baseurl: ""
+theme: jekyll-theme-minimal
+lang: de
